@@ -1,0 +1,26 @@
+AARAV SHARMA
+aarav.sharma@college.edu | +91 98765 12345 | github.com/aarav-dev | linkedin.com/in/aarav-sharma
+
+SUMMARY
+Second-year Computer Science undergraduate building foundational web and scripting projects. Seeking internship and placement opportunities to grow into a Full Stack Developer.
+
+EDUCATION
+B.Tech in Computer Science & Engineering — State Institute of Technology (2023 – 2027)
+CGPA: 8.1 / 10
+
+TECHNICAL SKILLS
+Languages: Python, JavaScript, HTML, CSS
+Tools: Git
+
+PROJECTS
+1. Campus Event Landing Page
+- Built a responsive multi-section event page using HTML, CSS, and vanilla JavaScript.
+- Managed version control and branch merges using Git.
+
+2. CLI Expense Tracker
+- Created a Python command-line script to categorize daily student expenses and export CSV summaries.
+- Improved file parsing speed by 25% using dictionary lookups.
+
+EXPERIENCE
+Web Club Member — College Coding Society (Jan 2025 – Present)
+- Helped 40+ freshers set up Git repositories and build their first HTML/CSS portfolio pages.

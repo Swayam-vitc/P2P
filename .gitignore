@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Python virtualenvs & cache
+.venv/
+ml-service/.venv/
+__pycache__/
+*.pyc
+
+# Build outputs
+dist/
+client/dist/
+
+# Environment secrets (keep .env.example committed)
+.env
+client/.env
+server/.env
+ml-service/.env
+
+# OS / Editor files
+.DS_Store
+*.log
